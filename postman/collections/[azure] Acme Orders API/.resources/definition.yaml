@@ -1,0 +1,19 @@
+$kind: collection
+description: >-
+  Manages customer checkout orders, lifecycle transitions, cancellations, and
+  fulfillment shipment tracking for Acme Commerce.
+
+
+  Contact Support:
+   Name: Commerce Platform Team
+   Email: commerce-apis@acme-commerce.example
+variables:
+  baseUrl: https://acme-gw-235a30.azure-api.net/orders
+auth:
+  - id: 068ee22a-91b5-44d7-a111-76cb4b284fa5
+    type: apikey
+    name: apikey auth
+    credentials:
+      key: Ocp-Apim-Subscription-Key
+      value: "{{apiKey}}"
+      in: header

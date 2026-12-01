@@ -1,15 +1,5 @@
-# Use this workspace to collaborate
 workspace:
-  id: ""
-
-# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
-
+  id: 81b39693-192c-491e-a7ff-a19cae3aa619
 cloudResources:
   collections:
-    ../postman/collections/API de Servicio SafeStar: 5e18653b-4379-4f23-8aa8-5f07f1f8a7d6
-
-# All resources in the `postman/` folder are automatically registered in Local View.
-# Point to additional files outside the `postman/` folder to register them individually. Example:
-#localResources:
-#  collections:
-#    - ../tests/E2E Test Collection/
+    ../postman/collections/[azure] Acme Orders API: 60661031-8f649bc6-bec2-4de8-9da0-98caa2db2ae5
